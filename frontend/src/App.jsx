@@ -16,7 +16,7 @@ import UserOrderHistory from './components/Profile/UserOrderHistory'
 import Settings from './components/Profile/Settings'
 import AdminDashboard from './pages/AdminDashboard'
 
-const App = () => {
+const App = () => { 
   const dispatch=useDispatch()
   const role=useSelector((state)=>state.auth.role)
   useEffect(()=>{
@@ -30,8 +30,7 @@ const App = () => {
     
   }},[])
 
-  
-  return (
+    return (
     <div className='bg-zinc-800'>
      
         <Navbar />
